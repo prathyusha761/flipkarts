@@ -1,2 +1,4 @@
  public class adittion
- sum a and b
+ sum a and 
+ add c and d
+ b
